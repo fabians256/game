@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dodge Enemy – Mobile Edition</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- MENU AWAL -->
+  <section id="menu" class="menu-screen">
+    <h1>Dodge Enemy</h1>
+
+    <div class="menu-box">
+      <h2>Atur Player</h2>
+      <label>Upload Player:
+        <input id="playerFile" type="file" accept="image/*" />
+      </label>
+
+      <h2>Atur Musuh</h2>
+      <label>Upload Musuh (bisa banyak):
+        <input id="enemyFiles" type="file" accept="image/*" multiple />
+      </label>
+
+      <label>Kesulitan:
+        <input id="difficulty" type="range" min="1" max="5" value="2" />
+      </label>
+
+      <button id="startGameBtn" class="primary-btn">Mulai Game</button>
+    </div>
+  </section>
+
+  <!-- LAYAR GAME -->
+  <section id="game" class="game-screen hidden">
+    <div class="top-ui">
+      <span id="score">Score: 0</span>
+      <button id="restartBtn">Restart</button>
+    </div>
+
+    <canvas id="gameCanvas" width="360" height="640"></canvas>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
